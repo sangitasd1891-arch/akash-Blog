@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="as">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akash Blog</title>
+<style>
+body{margin:0;background:#fff8ec;font-family:Arial;text-align:center}
+header{background:#781e2b;color:white;padding:25px}
+h1,h2{color:#781e2b}
+header h1{color:white}
+section{padding:35px 15px}
+.card{background:white;padding:25px;margin:15px;border-radius:12px}
+footer{background:#781e2b;color:white;padding:20px}
+</style>
+</head>
+<body>
+<header>
+<h1>🌺 Akash Blog</h1>
+<p>অসমীয়া মৰম ❤️ অসমীয়া Style</p>
+</header>
+<section>
+<h2>স্বাগতম Akash Blog-লৈ!</h2>
+<p>এইটো মোৰ নিজৰ Website।</p>
+</section>
+<section>
+<div class="card">
+<h2>📸 My Photos</h2>
+<p>মোৰ ফটো ইয়াত থাকিব।</p>
+</div>
+<div class="card">
+<h2>🎬 My Videos</h2>
+<p>মোৰ ভিডিঅ' ইয়াত থাকিব।</p>
+</div>
+<div class="card">
+<h2>🙋 About Me</h2>
+<p>মই আকাশ। মোৰ Blog-লৈ স্বাগতম।</p>
+</div>
+</section>
+<footer>© 2026 Akash Blog 🌺</footer>
+</body>
+</html>
